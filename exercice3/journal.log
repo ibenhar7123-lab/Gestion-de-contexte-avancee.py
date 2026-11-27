@@ -1,0 +1,22 @@
+[2026-11-27 22:04:49.336264] DÉBUT du traitement de 'C:\Users\user\OneDrive\Bureau\ProjetContextManagers\exercice3\data\operations.csv'
+[2026-11-27 22:04:49.336593] Ligne 1 : début ['afficher', 'Bonjour']
+[2026-11-27 22:04:49.336689] Ligne 1 : fin OK
+[2026-11-27 22:04:49.336726] Ligne 2 : début ['majuscule', 'hello monde']
+[2026-11-27 22:04:49.336764] Ligne 2 : fin OK
+[2026-11-27 22:04:49.336791] Ligne 4 : début ['somme', '2', '3', '4.5']
+[2026-11-27 22:04:49.336839] Ligne 4 : fin OK
+[2026-11-27 22:04:49.336880] FIN du traitement : 3 ligne(s), 0 erreur(s)
+[2026-11-27 22:04:49.337568] DÉBUT du traitement de 'C:\Users\user\OneDrive\Bureau\ProjetContextManagers\exercice3\data\operations_erreur.csv'
+[2026-11-27 22:04:49.337780] Ligne 1 : début ['afficher', 'avant']
+[2026-11-27 22:04:49.338031] Ligne 1 : fin OK
+[2026-11-27 22:04:49.338067] Ligne 2 : début ['diviser', '1', '0']
+[2026-11-27 22:04:49.338093] Ligne 2 : ERREUR ZeroDivisionError — float division by zero
+[2026-11-27 22:04:49.338135] FIN ANORMALE : ZeroDivisionError — float division by zero
+[2026-11-27 22:04:49.339552] DÉBUT du traitement de 'C:\Users\user\OneDrive\Bureau\ProjetContextManagers\exercice3\data\operations_erreur.csv'
+[2026-11-27 22:04:49.339816] Ligne 1 : début ['afficher', 'avant']
+[2026-11-27 22:04:49.339892] Ligne 1 : fin OK
+[2026-11-27 22:04:49.339925] Ligne 2 : début ['diviser', '1', '0']
+[2026-11-27 22:04:49.339968] Ligne 2 : ERREUR ZeroDivisionError — float division by zero
+[2026-11-27 22:04:49.339999] Ligne 3 : début ['afficher', 'apres']
+[2026-11-27 22:04:49.340037] Ligne 3 : fin OK
+[2026-11-27 22:04:49.340081] FIN du traitement : 2 ligne(s), 1 erreur(s)
